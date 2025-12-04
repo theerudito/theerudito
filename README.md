@@ -48,90 +48,44 @@ Skills
 <table>
   <tr>
       <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="C#" />
-      <br>HTML
-    </td>
-       <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="SASS" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
       <br>JavaScript
-    </td>
+      </td>
       <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS" />
-      <br>CSS
-    </td>
-     <td align="center" width="96"> 
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" width="48" height="48" alt="mysql" />
-      <br>Godot Engine
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" />
+      <br>C#
+      </td>
+       <td align="center" width="96">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="48" height="48" alt="GO" />
+      <br>GO
+     </td>
+      <td align="center" width="96">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter" />
+      <br>Flutter
     </td>
     <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" />
-      <br>VS Code
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="Postgres" />
+      <br>Postgres
     </td>
      <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="react" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="react" />
       <br>React
     </td>
       <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="figma" />
-      <br>C#
-    </td>
-    <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" width="48" height="48" alt="xamarin" />
-      <br>Go
-    </td>
-    <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="figma" />
-      <br>Figma
-    </td>
-  </tr>
-</table>
-  
-  
-  <table >
-   <tr>   
-     <td align="center" width="96">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png" width="48" height="48" alt="blazor" />
-      <br>Blazor
-    </td>
-      <td align="center" width="96">
-        <img src="https://firebasestorage.googleapis.com/v0/b/imagenes-cd065.appspot.com/o/tecnologias%2Fdocker.webp?alt=media&token=e13bc510-1e7c-45ff-9cbe-8a8357267a55" width="48" height="48" alt="docker" />
-      <br >Docker
-    </td> 
-       <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="48" height="48" alt="unity" />
-      <br >Unity Engine
-    </td>
-    <td align="center" width="96">
-        <img src="https://www.delponto.pt/_ipx/_/saas_logo.svg" width="48" height="48" alt="windev" />
-      <br >WinDev
-    </td>
-    <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="48" height="48" alt="Firebase" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="48" height="48" alt="figma" />
       <br>Firebase
     </td>
-     <td align="center" width="96"> 
-        <img src="https://firebasestorage.googleapis.com/v0/b/imagenes-cd065.appspot.com/o/tecnologias%2Fmongodb-original.svg?alt=media&token=a0fdbb7f-fa57-4bc5-a16e-f07080f45302" width="48" height="48" alt="mongo"/>
-      <br>MongoDB
+    <td align="center" width="96">
+        <img src="https://camo.githubusercontent.com/6531e2b8abbda4aaa81fdb07a7dfd4af7814a41dede425d5421fcde9ed64bf87/68747470733a2f2f7777772e64656c706f6e746f2e70742f5f6970782f5f2f736161735f6c6f676f2e737667" width="48" height="48" alt="xamarin" />
+      <br>Windev
     </td>
-       <td align="center" width="96"> 
-        <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" width="48" height="48" alt="mysql" />
-      <br>SQL
-    </td>
-     </td>
-       <td align="center" width="96"> 
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="git" />
-      <br>Git
-    </td>
-    </td>
-       <td align="center" width="96"> 
-            <img src="https://firebasestorage.googleapis.com/v0/b/imagenes-cd065.appspot.com/o/tecnologias%2Fgithub-original.svg?alt=media&token=893cc37d-d6b4-43d2-9ee3-f3eedcabf4bb" width="48" height="48" alt="github" />
-      <br>GitHub
+    <td align="center" width="96">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="figma" />
+      <br>Docker
     </td>
   </tr>
 </table>
-
-
-
+  
 ## About me
 
 Hello, I am Jorge Loor from Ecuador, a lover of technology, everything I learned was self-taught and every day I try to learn new things;

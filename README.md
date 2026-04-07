@@ -7,7 +7,7 @@
 
   - Software Developer With .NET, WinDev with Wlanguaje and Go
   - 4 year of development experience full stack 
-  - Check my site [https://jorgeloor-dev.web.app/portfolio](https://jorgeloor-dev.web.app)
+  - Check my site [https://jorgeloor-dev.web.app](https://jorgeloor-dev.web.app)
 
 ## Oracle Next Education Group #3
 <table>

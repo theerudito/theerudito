@@ -76,7 +76,7 @@ Skills
       <br>Firebase
     </td>
     <td align="center" width="96">
-        <img src="https://camo.githubusercontent.com/6531e2b8abbda4aaa81fdb07a7dfd4af7814a41dede425d5421fcde9ed64bf87/68747470733a2f2f7777772e64656c706f6e746f2e70742f5f6970782f5f2f736161735f6c6f676f2e737667" width="48" height="48" alt="xamarin" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg"" width="48" height="48" alt="xamarin" />
       <br>Windev
     </td>
     <td align="center" width="96">
